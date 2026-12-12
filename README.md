@@ -94,12 +94,6 @@
   <img src="https://streak-stats.demolab.com?user=zeesprofile&theme=default&hide_border=true" />
 </p>
 
-## 🟩 Contribution Calendar
-
-<p align="center">
-  <img src="https://ghchart.xqsit94.in/dark:default/zeesprofile" alt="GitHub Contribution Calendar" width="100%" />
-</p>
-
 ---
 
 <h3 align="center">💭 A Little Reminder</h3>
