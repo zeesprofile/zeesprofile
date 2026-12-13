@@ -1,4 +1,4 @@
-# Hey, I'm Zee! 👋
+# Hey, I'm Zee! 😺
 
 <h3 align="center">Software Engineering Student | Python Developer | Web Development Enthusiast</h3>
 
